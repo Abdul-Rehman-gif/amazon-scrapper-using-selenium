@@ -1,15 +1,7 @@
-
-# Ignore the scraped data file
-amazon_scraped_results.json
-
-# Ignore Python cache files
+venv/
 __pycache__/
 *.pyc
-
-# Ignore local virtual environments (if you use them)
-venv/
+*.csv
 .env
-
-# Ignore operating system files
-.DS_Store
-Thumbs.db
+.idea/
+.vscode/
